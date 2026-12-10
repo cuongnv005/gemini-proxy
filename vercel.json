@@ -2,6 +2,9 @@
   "functions": {
     "api/generate.js": {
       "regions": ["iad1"]
+    },
+    "api/appstore.js": {
+      "regions": ["iad1"]
     }
   }
 }
